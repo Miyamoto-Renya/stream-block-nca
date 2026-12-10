@@ -1,0 +1,2888 @@
+{
+  "schema_version": 1,
+  "triton_version": "3.2.0",
+  "warp_size": 32,
+  "extra_hidden_args": 0,
+  "archs": {
+    "gfx1030": {
+      "sbn_pass1_stats_sketch_fp32": {
+        "hsaco": "gfx1030/sbn_pass1_stats_sketch_fp32.hsaco",
+        "symbol": "sbn_pass1_stats_sketch_fp32",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 112,
+        "vgpr_count": 88,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 64,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "w_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g2_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_prev_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "nca_every",
+            "type": "i32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_pass1_stats_sketch_fp16": {
+        "hsaco": "gfx1030/sbn_pass1_stats_sketch_fp16.hsaco",
+        "symbol": "sbn_pass1_stats_sketch_fp16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 112,
+        "vgpr_count": 101,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 68,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "w_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g2_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_prev_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "nca_every",
+            "type": "i32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_pass1_stats_sketch_bf16": {
+        "hsaco": "gfx1030/sbn_pass1_stats_sketch_bf16.hsaco",
+        "symbol": "sbn_pass1_stats_sketch_bf16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 112,
+        "vgpr_count": 101,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 68,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "w_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g2_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_prev_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "nca_every",
+            "type": "i32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_pass2_moments_nca": {
+        "hsaco": "gfx1030/sbn_pass2_moments_nca.hsaco",
+        "symbol": "sbn_pass2_moments_nca",
+        "num_warps": 8,
+        "warp_size": 32,
+        "shared_mem_bytes": 64,
+        "block_m": 1024,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 280,
+        "vgpr_count": 53,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 86,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "u_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "rho_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gamma_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gain_grid_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_prev_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g2_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "r_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_blk_mom_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gamma_tmp_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "layer_e_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_e_init_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "layer_gamma_bar_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_de_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_dg_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "nca_every",
+            "type": "i32"
+          },
+          {
+            "name": "beta2",
+            "type": "fp32"
+          },
+          {
+            "name": "eps",
+            "type": "fp32"
+          },
+          {
+            "name": "per_param_rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "beta_u",
+            "type": "fp32"
+          },
+          {
+            "name": "beta_rho",
+            "type": "fp32"
+          },
+          {
+            "name": "beta_e",
+            "type": "fp32"
+          },
+          {
+            "name": "alpha_sp",
+            "type": "fp32"
+          },
+          {
+            "name": "alpha_dep",
+            "type": "fp32"
+          },
+          {
+            "name": "nca_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "w_rho",
+            "type": "fp32"
+          },
+          {
+            "name": "w_u",
+            "type": "fp32"
+          },
+          {
+            "name": "w_depth",
+            "type": "fp32"
+          },
+          {
+            "name": "hier_var_weight",
+            "type": "fp32"
+          },
+          {
+            "name": "delta_max",
+            "type": "fp32"
+          },
+          {
+            "name": "gain_log_clamp",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_pass3_apply_sr_fp32": {
+        "hsaco": "gfx1030/sbn_pass3_apply_sr_fp32.hsaco",
+        "symbol": "sbn_pass3_apply_sr_fp32",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2176,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 104,
+        "vgpr_count": 50,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 29,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gain_grid_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_pass3_apply_sr_fp16": {
+        "hsaco": "gfx1030/sbn_pass3_apply_sr_fp16.hsaco",
+        "symbol": "sbn_pass3_apply_sr_fp16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2304,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 104,
+        "vgpr_count": 106,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 57,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gain_grid_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_pass3_apply_sr_bf16": {
+        "hsaco": "gfx1030/sbn_pass3_apply_sr_bf16.hsaco",
+        "symbol": "sbn_pass3_apply_sr_bf16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2304,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 104,
+        "vgpr_count": 114,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 57,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gain_grid_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_embed_pass1_fp32": {
+        "hsaco": "gfx1030/sbn_embed_pass1_fp32.hsaco",
+        "symbol": "sbn_embed_pass1_fp32",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 52,
+        "vgpr_count": 55,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 28,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_embed_pass1_fp16": {
+        "hsaco": "gfx1030/sbn_embed_pass1_fp16.hsaco",
+        "symbol": "sbn_embed_pass1_fp16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 52,
+        "vgpr_count": 70,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 31,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_embed_pass1_bf16": {
+        "hsaco": "gfx1030/sbn_embed_pass1_bf16.hsaco",
+        "symbol": "sbn_embed_pass1_bf16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 52,
+        "vgpr_count": 67,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 31,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_embed_pass2": {
+        "hsaco": "gfx1030/sbn_embed_pass2.hsaco",
+        "symbol": "sbn_embed_pass2",
+        "num_warps": 8,
+        "warp_size": 32,
+        "shared_mem_bytes": 32,
+        "block_m": 2048,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 100,
+        "vgpr_count": 61,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 46,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "beta2",
+            "type": "fp32"
+          },
+          {
+            "name": "eps",
+            "type": "fp32"
+          },
+          {
+            "name": "per_param_rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "rms_clip",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_embed_apply_fp32": {
+        "hsaco": "gfx1030/sbn_embed_apply_fp32.hsaco",
+        "symbol": "sbn_embed_apply_fp32",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2176,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 96,
+        "vgpr_count": 50,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 29,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_embed_apply_fp16": {
+        "hsaco": "gfx1030/sbn_embed_apply_fp16.hsaco",
+        "symbol": "sbn_embed_apply_fp16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2304,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 96,
+        "vgpr_count": 106,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 57,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_embed_apply_bf16": {
+        "hsaco": "gfx1030/sbn_embed_apply_bf16.hsaco",
+        "symbol": "sbn_embed_apply_bf16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2304,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 96,
+        "vgpr_count": 114,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 57,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_adamw_1d_fp32": {
+        "hsaco": "gfx1030/sbn_adamw_1d_fp32.hsaco",
+        "symbol": "sbn_adamw_1d_fp32",
+        "num_warps": 8,
+        "warp_size": 32,
+        "shared_mem_bytes": 32,
+        "block_m": 1024,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 88,
+        "vgpr_count": 32,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 26,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "m_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "v_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "n_elems",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "beta1",
+            "type": "fp32"
+          },
+          {
+            "name": "beta2",
+            "type": "fp32"
+          },
+          {
+            "name": "adam_eps",
+            "type": "fp32"
+          },
+          {
+            "name": "per_param_rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_adamw_1d_fp16": {
+        "hsaco": "gfx1030/sbn_adamw_1d_fp16.hsaco",
+        "symbol": "sbn_adamw_1d_fp16",
+        "num_warps": 8,
+        "warp_size": 32,
+        "shared_mem_bytes": 32,
+        "block_m": 1024,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 88,
+        "vgpr_count": 38,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 43,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "m_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "v_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "n_elems",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "beta1",
+            "type": "fp32"
+          },
+          {
+            "name": "beta2",
+            "type": "fp32"
+          },
+          {
+            "name": "adam_eps",
+            "type": "fp32"
+          },
+          {
+            "name": "per_param_rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_adamw_1d_bf16": {
+        "hsaco": "gfx1030/sbn_adamw_1d_bf16.hsaco",
+        "symbol": "sbn_adamw_1d_bf16",
+        "num_warps": 8,
+        "warp_size": 32,
+        "shared_mem_bytes": 32,
+        "block_m": 1024,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 88,
+        "vgpr_count": 37,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 43,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "m_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "v_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "n_elems",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "beta1",
+            "type": "fp32"
+          },
+          {
+            "name": "beta2",
+            "type": "fp32"
+          },
+          {
+            "name": "adam_eps",
+            "type": "fp32"
+          },
+          {
+            "name": "per_param_rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_depth_laplacian": {
+        "hsaco": "gfx1030/sbn_depth_laplacian.hsaco",
+        "symbol": "sbn_depth_laplacian",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2048,
+        "block_m": 256,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 68,
+        "vgpr_count": 32,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 26,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "slot_cur_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot_prev_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot_next_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "layer_e_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_e_init_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "layer_gamma_bar_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_de_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_dg_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "num_chain_entries",
+            "type": "i32"
+          }
+        ]
+      }
+    },
+    "gfx1032": {
+      "sbn_pass1_stats_sketch_fp32": {
+        "hsaco": "gfx1032/sbn_pass1_stats_sketch_fp32.hsaco",
+        "symbol": "sbn_pass1_stats_sketch_fp32",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 112,
+        "vgpr_count": 88,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 64,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "w_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g2_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_prev_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "nca_every",
+            "type": "i32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_pass1_stats_sketch_fp16": {
+        "hsaco": "gfx1032/sbn_pass1_stats_sketch_fp16.hsaco",
+        "symbol": "sbn_pass1_stats_sketch_fp16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 112,
+        "vgpr_count": 101,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 68,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "w_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g2_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_prev_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "nca_every",
+            "type": "i32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_pass1_stats_sketch_bf16": {
+        "hsaco": "gfx1032/sbn_pass1_stats_sketch_bf16.hsaco",
+        "symbol": "sbn_pass1_stats_sketch_bf16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 112,
+        "vgpr_count": 101,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 68,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "w_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g2_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_prev_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "nca_every",
+            "type": "i32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_pass2_moments_nca": {
+        "hsaco": "gfx1032/sbn_pass2_moments_nca.hsaco",
+        "symbol": "sbn_pass2_moments_nca",
+        "num_warps": 8,
+        "warp_size": 32,
+        "shared_mem_bytes": 64,
+        "block_m": 1024,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 280,
+        "vgpr_count": 53,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 86,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "u_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "rho_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gamma_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gain_grid_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_prev_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g2_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "h_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "r_blk_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_blk_mom_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gamma_tmp_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "layer_e_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_e_init_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "layer_gamma_bar_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_de_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_dg_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "nca_every",
+            "type": "i32"
+          },
+          {
+            "name": "beta2",
+            "type": "fp32"
+          },
+          {
+            "name": "eps",
+            "type": "fp32"
+          },
+          {
+            "name": "per_param_rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "beta_u",
+            "type": "fp32"
+          },
+          {
+            "name": "beta_rho",
+            "type": "fp32"
+          },
+          {
+            "name": "beta_e",
+            "type": "fp32"
+          },
+          {
+            "name": "alpha_sp",
+            "type": "fp32"
+          },
+          {
+            "name": "alpha_dep",
+            "type": "fp32"
+          },
+          {
+            "name": "nca_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "w_rho",
+            "type": "fp32"
+          },
+          {
+            "name": "w_u",
+            "type": "fp32"
+          },
+          {
+            "name": "w_depth",
+            "type": "fp32"
+          },
+          {
+            "name": "hier_var_weight",
+            "type": "fp32"
+          },
+          {
+            "name": "delta_max",
+            "type": "fp32"
+          },
+          {
+            "name": "gain_log_clamp",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_pass3_apply_sr_fp32": {
+        "hsaco": "gfx1032/sbn_pass3_apply_sr_fp32.hsaco",
+        "symbol": "sbn_pass3_apply_sr_fp32",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2176,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 104,
+        "vgpr_count": 50,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 29,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gain_grid_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_pass3_apply_sr_fp16": {
+        "hsaco": "gfx1032/sbn_pass3_apply_sr_fp16.hsaco",
+        "symbol": "sbn_pass3_apply_sr_fp16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2304,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 104,
+        "vgpr_count": 106,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 57,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gain_grid_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_pass3_apply_sr_bf16": {
+        "hsaco": "gfx1032/sbn_pass3_apply_sr_bf16.hsaco",
+        "symbol": "sbn_pass3_apply_sr_bf16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2304,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 104,
+        "vgpr_count": 114,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 57,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "gain_grid_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_embed_pass1_fp32": {
+        "hsaco": "gfx1032/sbn_embed_pass1_fp32.hsaco",
+        "symbol": "sbn_embed_pass1_fp32",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 52,
+        "vgpr_count": 55,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 28,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_embed_pass1_fp16": {
+        "hsaco": "gfx1032/sbn_embed_pass1_fp16.hsaco",
+        "symbol": "sbn_embed_pass1_fp16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 52,
+        "vgpr_count": 70,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 31,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_embed_pass1_bf16": {
+        "hsaco": "gfx1032/sbn_embed_pass1_bf16.hsaco",
+        "symbol": "sbn_embed_pass1_bf16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 1024,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 52,
+        "vgpr_count": 67,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 31,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "g_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_embed_pass2": {
+        "hsaco": "gfx1032/sbn_embed_pass2.hsaco",
+        "symbol": "sbn_embed_pass2",
+        "num_warps": 8,
+        "warp_size": 32,
+        "shared_mem_bytes": 32,
+        "block_m": 2048,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 100,
+        "vgpr_count": 61,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 46,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "r_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "c_cur_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "beta2",
+            "type": "fp32"
+          },
+          {
+            "name": "eps",
+            "type": "fp32"
+          },
+          {
+            "name": "per_param_rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "rms_clip",
+            "type": "fp32"
+          }
+        ]
+      },
+      "sbn_embed_apply_fp32": {
+        "hsaco": "gfx1032/sbn_embed_apply_fp32.hsaco",
+        "symbol": "sbn_embed_apply_fp32",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2176,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 96,
+        "vgpr_count": 50,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 29,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_embed_apply_fp16": {
+        "hsaco": "gfx1032/sbn_embed_apply_fp16.hsaco",
+        "symbol": "sbn_embed_apply_fp16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2304,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 96,
+        "vgpr_count": 106,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 57,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_embed_apply_bf16": {
+        "hsaco": "gfx1032/sbn_embed_apply_bf16.hsaco",
+        "symbol": "sbn_embed_apply_bf16",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2304,
+        "block_m": 64,
+        "block_n": 64,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 96,
+        "vgpr_count": 114,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 57,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "inv_r_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "inv_c_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "scalars_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "nonfinite_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "m",
+            "type": "i32"
+          },
+          {
+            "name": "n",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "weight_decay",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_adamw_1d_fp32": {
+        "hsaco": "gfx1032/sbn_adamw_1d_fp32.hsaco",
+        "symbol": "sbn_adamw_1d_fp32",
+        "num_warps": 8,
+        "warp_size": 32,
+        "shared_mem_bytes": 32,
+        "block_m": 1024,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 88,
+        "vgpr_count": 32,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 26,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "m_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "v_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "n_elems",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "beta1",
+            "type": "fp32"
+          },
+          {
+            "name": "beta2",
+            "type": "fp32"
+          },
+          {
+            "name": "adam_eps",
+            "type": "fp32"
+          },
+          {
+            "name": "per_param_rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_adamw_1d_fp16": {
+        "hsaco": "gfx1032/sbn_adamw_1d_fp16.hsaco",
+        "symbol": "sbn_adamw_1d_fp16",
+        "num_warps": 8,
+        "warp_size": 32,
+        "shared_mem_bytes": 32,
+        "block_m": 1024,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 88,
+        "vgpr_count": 38,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 43,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*fp16"
+          },
+          {
+            "name": "m_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "v_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "n_elems",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "beta1",
+            "type": "fp32"
+          },
+          {
+            "name": "beta2",
+            "type": "fp32"
+          },
+          {
+            "name": "adam_eps",
+            "type": "fp32"
+          },
+          {
+            "name": "per_param_rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_adamw_1d_bf16": {
+        "hsaco": "gfx1032/sbn_adamw_1d_bf16.hsaco",
+        "symbol": "sbn_adamw_1d_bf16",
+        "num_warps": 8,
+        "warp_size": 32,
+        "shared_mem_bytes": 32,
+        "block_m": 1024,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 88,
+        "vgpr_count": 37,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 43,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "w_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "g_ptr",
+            "type": "*bf16"
+          },
+          {
+            "name": "m_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "v_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "param_step_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot",
+            "type": "i32"
+          },
+          {
+            "name": "n_elems",
+            "type": "i32"
+          },
+          {
+            "name": "lr",
+            "type": "fp32"
+          },
+          {
+            "name": "beta1",
+            "type": "fp32"
+          },
+          {
+            "name": "beta2",
+            "type": "fp32"
+          },
+          {
+            "name": "adam_eps",
+            "type": "fp32"
+          },
+          {
+            "name": "per_param_rms_clip",
+            "type": "fp32"
+          },
+          {
+            "name": "inv_loss_scale",
+            "type": "fp32"
+          },
+          {
+            "name": "param_seed",
+            "type": "u32"
+          },
+          {
+            "name": "config_seed",
+            "type": "u64"
+          }
+        ]
+      },
+      "sbn_depth_laplacian": {
+        "hsaco": "gfx1032/sbn_depth_laplacian.hsaco",
+        "symbol": "sbn_depth_laplacian",
+        "num_warps": 4,
+        "warp_size": 32,
+        "shared_mem_bytes": 2048,
+        "block_m": 256,
+        "block_n": 1,
+        "extra_hidden_args": 0,
+        "kernarg_segment_size": 68,
+        "vgpr_count": 32,
+        "vgpr_spill_count": 0,
+        "sgpr_count": 26,
+        "sgpr_spill_count": 0,
+        "args": [
+          {
+            "name": "slot_cur_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot_prev_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "slot_next_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "layer_e_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_e_init_ptr",
+            "type": "*i32"
+          },
+          {
+            "name": "layer_gamma_bar_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_de_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "layer_dg_ptr",
+            "type": "*fp32"
+          },
+          {
+            "name": "num_chain_entries",
+            "type": "i32"
+          }
+        ]
+      }
+    }
+  }
+}

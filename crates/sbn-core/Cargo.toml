@@ -1,0 +1,8 @@
+[package]
+name = "sbn-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Core configuration, topology, stateless Philox/Rademacher hashing, IEEE-754 stochastic rounding, and CPU reference engine for StreamBlockNCA-Zero(k2)"
+
+[dependencies]

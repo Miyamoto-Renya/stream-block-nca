@@ -1,0 +1,13 @@
+[package]
+name = "sbn-hip"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pure-Rust ROCm HIP runtime, AOT .hsaco kernel registry, and StreamBlockNCA-Zero(k2) GPU optimizer"
+
+[dependencies]
+sbn-core = { path = "../sbn-core" }
+
+[[example]]
+name = "basic_stream"
+path = "../../examples/basic_stream.rs"

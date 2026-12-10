@@ -1,0 +1,15 @@
+[workspace]
+
+[package]
+name = "sbn-verification-tests"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+sbn-core = { path = "../crates/sbn-core" }
+sbn-hip = { path = "../crates/sbn-hip" }
+
+[[test]]
+name = "gpu_parity_test"
+path = "gpu_parity_test.rs"
