@@ -85,6 +85,10 @@ opt.step_param(h, w_ptr, g_ptr)   # accepts raw int device ptr, numpy array, DLP
 opt.finalize_step()
 ```
 
-## Specification
+## Specification & Benchmarks
 
-See [SPEC.md](SPEC.md) for the complete mathematical formulation, bit-level Rademacher/Philox/SR definitions, buffer layouts, C-order kernel ABIs, and `manifest.json` schema.
+- See [SPEC.md](SPEC.md) for the complete mathematical formulation, bit-level Rademacher/Philox/SR definitions, buffer layouts, C-order kernel ABIs, and `manifest.json` schema.
+- See [BENCHMARKS.md](BENCHMARKS.md) for full AMD RX 6600 hardware measurements and parity verification:
+  - **`2048×8192` FP32**: `1.501 ms/step`, **`201.2 GB/s`** (**89.8%** of RX 6600's 224 GB/s peak bandwidth).
+  - **12L `85M` (48 mats)**: `5.949 ms` (FP32) / `6.864 ms` (FP16) — **`10.88×` / `9.43×` faster** than PyTorch BlockNCA (`64.70 ms`) and **`6.68×` / `5.79×` faster** than PyTorch AdamW (`39.74 ms`).
+  - **30L `1.28B` FP16 (272 tensors)**: **`89.59 ms/step`**, optimizer state **`16.94 MiB`** (`0.01389 B/param`, **`864×` smaller** than FP32 AdamW), live VRAM **`2.79 / 7.98 GiB`**, `0 B` leak, `0.137%` FP16 SR drift (`100%` bit-exact vs CPU).
