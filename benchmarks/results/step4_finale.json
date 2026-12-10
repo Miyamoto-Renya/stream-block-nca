@@ -1,0 +1,96 @@
+{
+  "exaone_peak_push": [
+    {
+      "label": "StreamBlockNCA-Zero(k2,rc)@5.0e-05",
+      "lr": 5e-05,
+      "best_val": 1.29052,
+      "opt_mb": 17.79,
+      "peak_gb": 7.382,
+      "wall_s": 106.24,
+      "tok_per_s": 385.5,
+      "t_to_adaf": null,
+      "wall_speedup": 0.0,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.1805
+        },
+        {
+          "step": 10,
+          "wall_s": 26.77,
+          "val_loss": 1.50927
+        },
+        {
+          "step": 20,
+          "wall_s": 53.15,
+          "val_loss": 1.40356
+        },
+        {
+          "step": 30,
+          "wall_s": 79.77,
+          "val_loss": 1.32937
+        },
+        {
+          "step": 40,
+          "wall_s": 106.24,
+          "val_loss": 1.29052
+        }
+      ]
+    },
+    {
+      "label": "StreamSubPolar16-NCA(k2,rc)@4.0e-05",
+      "lr": 4e-05,
+      "best_val": 1.28243,
+      "opt_mb": 78.74,
+      "peak_gb": 7.439,
+      "wall_s": 136.28,
+      "tok_per_s": 300.6,
+      "t_to_adaf": 131.23,
+      "wall_speedup": 1.15,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.1805
+        },
+        {
+          "step": 10,
+          "wall_s": 34.21,
+          "val_loss": 1.44517
+        },
+        {
+          "step": 20,
+          "wall_s": 68.07,
+          "val_loss": 1.36419
+        },
+        {
+          "step": 30,
+          "wall_s": 101.94,
+          "val_loss": 1.31076
+        },
+        {
+          "step": 40,
+          "wall_s": 136.28,
+          "val_loss": 1.28243
+        }
+      ]
+    }
+  ],
+  "qwen35_4b_stream_capacity": [
+    {
+      "layers": 16,
+      "n_params_b": 1.785,
+      "oom": false,
+      "opt_mb": 28.8,
+      "peak_gb": 3.9,
+      "step_ms": 2639.0,
+      "finite": true
+    },
+    {
+      "layers": 24,
+      "oom": true,
+      "peak_gb": 7.61
+    }
+  ]
+}

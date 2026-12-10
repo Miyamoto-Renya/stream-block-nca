@@ -1,0 +1,120 @@
+{
+  "ref_adafactor_wall_s": 150.6,
+  "ref_adafactor_val": 1.2866,
+  "results": [
+    {
+      "label": "StreamBlockNCA-Zero(k2,rc)@2.5e-05",
+      "lr": 2.5e-05,
+      "best_val": 1.29683,
+      "opt_mb": 17.79,
+      "peak_gb": 7.382,
+      "wall_s": 105.59,
+      "tok_per_s": 387.9,
+      "t_to_adaf": null,
+      "wall_speedup": 0.0,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.1805
+        },
+        {
+          "step": 10,
+          "wall_s": 26.63,
+          "val_loss": 1.48616
+        },
+        {
+          "step": 20,
+          "wall_s": 52.63,
+          "val_loss": 1.3835
+        },
+        {
+          "step": 30,
+          "wall_s": 78.86,
+          "val_loss": 1.32507
+        },
+        {
+          "step": 40,
+          "wall_s": 105.59,
+          "val_loss": 1.29683
+        }
+      ]
+    },
+    {
+      "label": "StreamBlockNCA-Zero(k2,rc)@3.5e-05",
+      "lr": 3.5e-05,
+      "best_val": 1.28331,
+      "opt_mb": 17.79,
+      "peak_gb": 7.382,
+      "wall_s": 104.43,
+      "tok_per_s": 392.2,
+      "t_to_adaf": 101.65,
+      "wall_speedup": 1.48,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.1805
+        },
+        {
+          "step": 10,
+          "wall_s": 26.29,
+          "val_loss": 1.46107
+        },
+        {
+          "step": 20,
+          "wall_s": 52.31,
+          "val_loss": 1.3716
+        },
+        {
+          "step": 30,
+          "wall_s": 78.32,
+          "val_loss": 1.31426
+        },
+        {
+          "step": 40,
+          "wall_s": 104.43,
+          "val_loss": 1.28331
+        }
+      ]
+    },
+    {
+      "label": "StreamSubPolar16-NCA(k2,rc)@2.5e-05",
+      "lr": 2.5e-05,
+      "best_val": 1.29297,
+      "opt_mb": 78.74,
+      "peak_gb": 7.439,
+      "wall_s": 135.66,
+      "tok_per_s": 301.9,
+      "t_to_adaf": null,
+      "wall_speedup": 0.0,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.1805
+        },
+        {
+          "step": 10,
+          "wall_s": 34.08,
+          "val_loss": 1.47844
+        },
+        {
+          "step": 20,
+          "wall_s": 67.77,
+          "val_loss": 1.37038
+        },
+        {
+          "step": 30,
+          "wall_s": 101.58,
+          "val_loss": 1.31481
+        },
+        {
+          "step": 40,
+          "wall_s": 135.66,
+          "val_loss": 1.29297
+        }
+      ]
+    }
+  ]
+}

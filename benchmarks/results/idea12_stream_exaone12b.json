@@ -1,0 +1,184 @@
+{
+  "adaf_b4_oom": false,
+  "results": [
+    {
+      "label": "Adafactor-Zero(B1,ga4,ckpt)",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 1.5e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.18045,
+      "best_val": 1.28659,
+      "final_val": 1.28659,
+      "val_gain": 1.89386,
+      "opt_mb": 4.74,
+      "bpp": 0.0037,
+      "peak_gb": 5.81,
+      "wall_s": 150.58,
+      "ms_per_step": 3764.4,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.18045
+        },
+        {
+          "step": 20,
+          "wall_s": 75.14,
+          "val_loss": 1.38755
+        },
+        {
+          "step": 40,
+          "wall_s": 150.58,
+          "val_loss": 1.28659
+        }
+      ],
+      "tok_per_s": 272.0
+    },
+    {
+      "label": "StreamBlockNCA-Zero(k4)@2.5e-05",
+      "lr": 2.5e-05,
+      "batch_size": 4,
+      "use_ckpt": false,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.1805,
+      "best_val": 1.29438,
+      "val_gain": 1.88612,
+      "opt_mb": 17.79,
+      "bpp": 0.0139,
+      "peak_gb": 7.382,
+      "wall_s": 97.86,
+      "ms_per_step": 2446.6,
+      "tok_per_s": 418.5,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.1805
+        },
+        {
+          "step": 20,
+          "wall_s": 48.67,
+          "val_loss": 1.38653
+        },
+        {
+          "step": 40,
+          "wall_s": 97.86,
+          "val_loss": 1.29438
+        }
+      ],
+      "optimizer": "StreamBlockNCA-Zero(k4)"
+    },
+    {
+      "label": "StreamBlockNCA-Zero(k4)@3.5e-05",
+      "lr": 3.5e-05,
+      "batch_size": 4,
+      "use_ckpt": false,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.1805,
+      "best_val": 1.28934,
+      "val_gain": 1.89116,
+      "opt_mb": 17.79,
+      "bpp": 0.0139,
+      "peak_gb": 7.382,
+      "wall_s": 97.31,
+      "ms_per_step": 2432.8,
+      "tok_per_s": 420.9,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.1805
+        },
+        {
+          "step": 20,
+          "wall_s": 48.65,
+          "val_loss": 1.38254
+        },
+        {
+          "step": 40,
+          "wall_s": 97.31,
+          "val_loss": 1.28934
+        }
+      ],
+      "optimizer": "StreamBlockNCA-Zero(k4)"
+    },
+    {
+      "label": "StreamSubPolar16-NCA(k4)@2.5e-05",
+      "lr": 2.5e-05,
+      "batch_size": 4,
+      "use_ckpt": false,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.1805,
+      "best_val": 1.30117,
+      "val_gain": 1.87933,
+      "opt_mb": 78.74,
+      "bpp": 0.0615,
+      "peak_gb": 7.439,
+      "wall_s": 130.41,
+      "ms_per_step": 3260.3,
+      "tok_per_s": 314.1,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.1805
+        },
+        {
+          "step": 20,
+          "wall_s": 64.32,
+          "val_loss": 1.39648
+        },
+        {
+          "step": 40,
+          "wall_s": 130.41,
+          "val_loss": 1.30117
+        }
+      ],
+      "optimizer": "StreamSubPolar16-NCA(k4)"
+    },
+    {
+      "label": "StreamSubPolar32-NCA(k4)@2.5e-05",
+      "lr": 2.5e-05,
+      "batch_size": 4,
+      "use_ckpt": false,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.1805,
+      "best_val": 1.29683,
+      "val_gain": 1.88367,
+      "opt_mb": 139.69,
+      "bpp": 0.1092,
+      "peak_gb": 7.495,
+      "wall_s": 132.02,
+      "ms_per_step": 3300.5,
+      "tok_per_s": 310.3,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.1805
+        },
+        {
+          "step": 20,
+          "wall_s": 66.43,
+          "val_loss": 1.37311
+        },
+        {
+          "step": 40,
+          "wall_s": 132.02,
+          "val_loss": 1.29683
+        }
+      ],
+      "optimizer": "StreamSubPolar32-NCA(k4)"
+    }
+  ]
+}

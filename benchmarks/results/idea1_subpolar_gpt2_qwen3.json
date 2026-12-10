@@ -1,0 +1,322 @@
+{
+  "gpt2": [
+    {
+      "label": "SubPolar16-NCA(k4)@0.00035",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.00035,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.94955,
+      "final_val_loss": 1.94955,
+      "val_gain": 1.02273,
+      "train_wall_s": 53.604,
+      "ms_per_step": 446.7,
+      "opt_state_mb": 12.33,
+      "bytes_per_param": 0.0991,
+      "peak_vram_gb": 2.964,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 13.303,
+          "val_loss": 2.15669,
+          "train_loss": 2.70515
+        },
+        {
+          "step": 60,
+          "wall_s": 26.652,
+          "val_loss": 2.05706,
+          "train_loss": 2.17194
+        },
+        {
+          "step": 90,
+          "wall_s": 40.064,
+          "val_loss": 1.98013,
+          "train_loss": 1.96704
+        },
+        {
+          "step": 120,
+          "wall_s": 53.604,
+          "val_loss": 1.94955,
+          "train_loss": 1.89026
+        }
+      ],
+      "optimizer": "SubPolar16-NCA(k4)"
+    },
+    {
+      "label": "SubPolar16-NCA(k4)@0.0005",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.0005,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.94888,
+      "final_val_loss": 1.94888,
+      "val_gain": 1.0234,
+      "train_wall_s": 53.963,
+      "ms_per_step": 449.69,
+      "opt_state_mb": 12.33,
+      "bytes_per_param": 0.0991,
+      "peak_vram_gb": 2.959,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 13.32,
+          "val_loss": 2.22308,
+          "train_loss": 2.77408
+        },
+        {
+          "step": 60,
+          "wall_s": 26.898,
+          "val_loss": 2.09324,
+          "train_loss": 2.19779
+        },
+        {
+          "step": 90,
+          "wall_s": 40.443,
+          "val_loss": 1.9863,
+          "train_loss": 1.96523
+        },
+        {
+          "step": 120,
+          "wall_s": 53.963,
+          "val_loss": 1.94888,
+          "train_loss": 1.86559
+        }
+      ],
+      "optimizer": "SubPolar16-NCA(k4)"
+    },
+    {
+      "label": "SubPolar32-NCA(k4)@0.0004",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.0004,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.94278,
+      "final_val_loss": 1.94278,
+      "val_gain": 1.0295,
+      "train_wall_s": 54.545,
+      "ms_per_step": 454.54,
+      "opt_state_mb": 21.88,
+      "bytes_per_param": 0.1758,
+      "peak_vram_gb": 2.968,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 13.489,
+          "val_loss": 2.15641,
+          "train_loss": 2.68763
+        },
+        {
+          "step": 60,
+          "wall_s": 27.214,
+          "val_loss": 2.05228,
+          "train_loss": 2.16266
+        },
+        {
+          "step": 90,
+          "wall_s": 40.896,
+          "val_loss": 1.97315,
+          "train_loss": 1.95298
+        },
+        {
+          "step": 120,
+          "wall_s": 54.545,
+          "val_loss": 1.94278,
+          "train_loss": 1.8728
+        }
+      ],
+      "optimizer": "SubPolar32-NCA(k4)"
+    },
+    {
+      "label": "SubPolar32-NCA(k4)@0.00055",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.00055,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.94884,
+      "final_val_loss": 1.94884,
+      "val_gain": 1.02344,
+      "train_wall_s": 54.598,
+      "ms_per_step": 454.98,
+      "opt_state_mb": 21.88,
+      "bytes_per_param": 0.1758,
+      "peak_vram_gb": 2.968,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 13.494,
+          "val_loss": 2.19956,
+          "train_loss": 2.78421
+        },
+        {
+          "step": 60,
+          "wall_s": 27.235,
+          "val_loss": 2.08674,
+          "train_loss": 2.19792
+        },
+        {
+          "step": 90,
+          "wall_s": 40.937,
+          "val_loss": 1.98711,
+          "train_loss": 1.95498
+        },
+        {
+          "step": 120,
+          "wall_s": 54.598,
+          "val_loss": 1.94884,
+          "train_loss": 1.8587
+        }
+      ],
+      "optimizer": "SubPolar32-NCA(k4)"
+    }
+  ],
+  "qwen3_06b": [
+    {
+      "label": "SubPolar16-NCA(k4)@2e-05",
+      "model_id": "Qwen/Qwen3-0.6B",
+      "lr": 2e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 596049920,
+      "init_val": 1.89538,
+      "best_val": 1.19701,
+      "final_val": 1.19701,
+      "val_gain": 0.69837,
+      "opt_mb": 49.19,
+      "bpp": 0.0825,
+      "peak_gb": 3.068,
+      "wall_s": 120.66,
+      "ms_per_step": 2011.0,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 1.89538
+        },
+        {
+          "step": 20,
+          "wall_s": 40.34,
+          "val_loss": 1.26678
+        },
+        {
+          "step": 40,
+          "wall_s": 80.59,
+          "val_loss": 1.21198
+        },
+        {
+          "step": 60,
+          "wall_s": 120.66,
+          "val_loss": 1.19701
+        }
+      ],
+      "optimizer": "SubPolar16-NCA(k4)"
+    },
+    {
+      "label": "SubPolar32-NCA(k4)@2e-05",
+      "model_id": "Qwen/Qwen3-0.6B",
+      "lr": 2e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 596049920,
+      "init_val": 1.89538,
+      "best_val": 1.19703,
+      "final_val": 1.19703,
+      "val_gain": 0.69835,
+      "opt_mb": 89.56,
+      "bpp": 0.1503,
+      "peak_gb": 3.11,
+      "wall_s": 121.94,
+      "ms_per_step": 2032.4,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 1.89538
+        },
+        {
+          "step": 20,
+          "wall_s": 40.72,
+          "val_loss": 1.26505
+        },
+        {
+          "step": 40,
+          "wall_s": 81.53,
+          "val_loss": 1.21069
+        },
+        {
+          "step": 60,
+          "wall_s": 121.94,
+          "val_loss": 1.19703
+        }
+      ],
+      "optimizer": "SubPolar32-NCA(k4)"
+    },
+    {
+      "label": "BlockNCA-Zero(k4)@2.5e-05",
+      "model_id": "Qwen/Qwen3-0.6B",
+      "lr": 2.5e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 596049920,
+      "init_val": 1.89538,
+      "best_val": 1.19687,
+      "final_val": 1.19687,
+      "val_gain": 0.69851,
+      "opt_mb": 8.82,
+      "bpp": 0.0148,
+      "peak_gb": 3.034,
+      "wall_s": 107.83,
+      "ms_per_step": 1797.1,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 1.89538
+        },
+        {
+          "step": 20,
+          "wall_s": 35.92,
+          "val_loss": 1.27423
+        },
+        {
+          "step": 40,
+          "wall_s": 71.94,
+          "val_loss": 1.21502
+        },
+        {
+          "step": 60,
+          "wall_s": 107.83,
+          "val_loss": 1.19687
+        }
+      ],
+      "optimizer": "BlockNCA-Zero(k4)"
+    }
+  ]
+}

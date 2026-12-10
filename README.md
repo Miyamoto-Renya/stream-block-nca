@@ -87,8 +87,11 @@ opt.finalize_step()
 
 ## Specification & Benchmarks
 
+![Block-NCA Optimizer Breakthrough Summary](assets/fig15_block_nca_optimizer_breakthrough.png)
+
 - See [SPEC.md](SPEC.md) for the complete mathematical formulation, bit-level Rademacher/Philox/SR definitions, buffer layouts, C-order kernel ABIs, and `manifest.json` schema.
-- See [BENCHMARKS.md](BENCHMARKS.md) for full AMD RX 6600 hardware measurements and parity verification:
-  - **`2048×8192` FP32**: `1.501 ms/step`, **`201.2 GB/s`** (**89.8%** of RX 6600's 224 GB/s peak bandwidth).
-  - **12L `85M` (48 mats)**: `5.949 ms` (FP32) / `6.864 ms` (FP16) — **`10.88×` / `9.43×` faster** than PyTorch BlockNCA (`64.70 ms`) and **`6.68×` / `5.79×` faster** than PyTorch AdamW (`39.74 ms`).
-  - **30L `1.28B` FP16 (272 tensors)**: **`89.59 ms/step`**, optimizer state **`16.94 MiB`** (`0.01389 B/param`, **`864×` smaller** than FP32 AdamW), live VRAM **`2.79 / 7.98 GiB`**, `0 B` leak, `0.137%` FP16 SR drift (`100%` bit-exact vs CPU).
+- See [BENCHMARKS.md](BENCHMARKS.md) and [`benchmarks/results/`](benchmarks/results/) for full AMD RX 6600 hardware measurements, parity verification, and 4-LLM training results:
+  - **Standalone Kernel Bandwidth (`2048×8192` FP32)**: `1.501 ms/step`, **`201.2 GB/s`** (**89.8%** of RX 6600's 224 GB/s peak bandwidth).
+  - **12L `85M` Optimizer Speed**: `5.949 ms` (FP32) / `6.864 ms` (FP16) — **`10.88×` / `9.43×` faster** than PyTorch BlockNCA (`64.70 ms`) and **`6.68×` / `5.79×` faster** than PyTorch AdamW (`39.74 ms`).
+  - **30L `1.28B` Live Engine Footprint**: **`89.59 ms/step`**, optimizer state **`16.94 MiB`** (`0.01389 B/param`, **`864×` smaller** than FP32 AdamW), live VRAM **`2.79 / 7.98 GiB`**, `0 B` leak, `0.137%` FP16 SR drift (`100%` bit-exact vs CPU).
+  - **Multi-LLM End-to-End Proof (4 Models on 8 GiB RX 6600)**: Outperforms `Adafactor-Zero` on all 4 models (`GPT-2 124M`, `Qwen3-0.6B`, `EXAONE-1.2B`, `Qwen3.5-4B`), delivers **`1.48×` wall-clock speedup** on `EXAONE-1.2B` (`17.79 MB` opt state, `392.2 tok/s`), and scales to **`1.785B` full-rank trainable parameters** (`16/32` layers of `Qwen3.5-4B`) in just **`3.90 GiB` peak VRAM**.

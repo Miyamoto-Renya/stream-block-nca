@@ -1,0 +1,482 @@
+{
+  "results": [
+    {
+      "label": "BlockNCA2-int8-polar3@lr=0.0014",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.0014,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.93694,
+      "final_val_loss": 1.93694,
+      "val_gain": 1.03534,
+      "train_wall_s": 75.079,
+      "ms_per_step": 625.65,
+      "opt_state_mb": 126.85,
+      "bytes_per_param": 1.0194,
+      "peak_vram_gb": 3.079,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 18.405,
+          "val_loss": 2.12732,
+          "train_loss": 2.52897
+        },
+        {
+          "step": 60,
+          "wall_s": 37.272,
+          "val_loss": 2.02208,
+          "train_loss": 2.05143
+        },
+        {
+          "step": 90,
+          "wall_s": 56.165,
+          "val_loss": 1.97007,
+          "train_loss": 1.86145
+        },
+        {
+          "step": 120,
+          "wall_s": 75.079,
+          "val_loss": 1.93694,
+          "train_loss": 1.77353
+        }
+      ],
+      "optimizer": "BlockNCA2-int8-polar3"
+    },
+    {
+      "label": "Ablation-int8-polar3-NoNCA@lr=0.0011",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.0011,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.93361,
+      "final_val_loss": 1.93361,
+      "val_gain": 1.03867,
+      "train_wall_s": 75.114,
+      "ms_per_step": 625.95,
+      "opt_state_mb": 126.85,
+      "bytes_per_param": 1.0194,
+      "peak_vram_gb": 3.084,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 18.314,
+          "val_loss": 2.12855,
+          "train_loss": 2.56575
+        },
+        {
+          "step": 60,
+          "wall_s": 37.232,
+          "val_loss": 2.01488,
+          "train_loss": 2.06723
+        },
+        {
+          "step": 90,
+          "wall_s": 56.188,
+          "val_loss": 1.96238,
+          "train_loss": 1.88082
+        },
+        {
+          "step": 120,
+          "wall_s": 75.114,
+          "val_loss": 1.93361,
+          "train_loss": 1.79958
+        }
+      ],
+      "optimizer": "Ablation-int8-polar3-NoNCA"
+    },
+    {
+      "label": "BlockNCA3-asym-polar3@lr=0.0011",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.0011,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.93203,
+      "final_val_loss": 1.93203,
+      "val_gain": 1.04025,
+      "train_wall_s": 75.333,
+      "ms_per_step": 627.78,
+      "opt_state_mb": 126.85,
+      "bytes_per_param": 1.0194,
+      "peak_vram_gb": 3.084,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 18.382,
+          "val_loss": 2.12489,
+          "train_loss": 2.55195
+        },
+        {
+          "step": 60,
+          "wall_s": 37.361,
+          "val_loss": 2.01246,
+          "train_loss": 2.05367
+        },
+        {
+          "step": 90,
+          "wall_s": 56.342,
+          "val_loss": 1.96101,
+          "train_loss": 1.87011
+        },
+        {
+          "step": 120,
+          "wall_s": 75.333,
+          "val_loss": 1.93203,
+          "train_loss": 1.78952
+        }
+      ],
+      "optimizer": "BlockNCA3-asym-polar3"
+    },
+    {
+      "label": "BlockNCA3-asym-polar3@lr=0.0014",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.0014,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.94081,
+      "final_val_loss": 1.94081,
+      "val_gain": 1.03147,
+      "train_wall_s": 75.39,
+      "ms_per_step": 628.25,
+      "opt_state_mb": 126.85,
+      "bytes_per_param": 1.0194,
+      "peak_vram_gb": 3.084,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 18.383,
+          "val_loss": 2.13776,
+          "train_loss": 2.53128
+        },
+        {
+          "step": 60,
+          "wall_s": 37.367,
+          "val_loss": 2.02795,
+          "train_loss": 2.05408
+        },
+        {
+          "step": 90,
+          "wall_s": 56.373,
+          "val_loss": 1.97536,
+          "train_loss": 1.86514
+        },
+        {
+          "step": 120,
+          "wall_s": 75.39,
+          "val_loss": 1.94081,
+          "train_loss": 1.77549
+        }
+      ],
+      "optimizer": "BlockNCA3-asym-polar3"
+    },
+    {
+      "label": "BlockNCA3-zeromean-polar3@lr=0.0013",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.0013,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.93786,
+      "final_val_loss": 1.93786,
+      "val_gain": 1.03442,
+      "train_wall_s": 75.264,
+      "ms_per_step": 627.2,
+      "opt_state_mb": 126.85,
+      "bytes_per_param": 1.0194,
+      "peak_vram_gb": 3.084,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 18.36,
+          "val_loss": 2.12833,
+          "train_loss": 2.55
+        },
+        {
+          "step": 60,
+          "wall_s": 37.343,
+          "val_loss": 2.023,
+          "train_loss": 2.05959
+        },
+        {
+          "step": 90,
+          "wall_s": 56.315,
+          "val_loss": 1.97144,
+          "train_loss": 1.8732
+        },
+        {
+          "step": 120,
+          "wall_s": 75.264,
+          "val_loss": 1.93786,
+          "train_loss": 1.78336
+        }
+      ],
+      "optimizer": "BlockNCA3-zeromean-polar3"
+    },
+    {
+      "label": "BlockNCA3-zero-diag@lr=0.0006",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.0006,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.96266,
+      "final_val_loss": 1.96266,
+      "val_gain": 1.00962,
+      "train_wall_s": 50.787,
+      "ms_per_step": 423.23,
+      "opt_state_mb": 2.69,
+      "bytes_per_param": 0.0216,
+      "peak_vram_gb": 2.955,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 12.517,
+          "val_loss": 2.31555,
+          "train_loss": 2.91681
+        },
+        {
+          "step": 60,
+          "wall_s": 25.294,
+          "val_loss": 2.14234,
+          "train_loss": 2.28797
+        },
+        {
+          "step": 90,
+          "wall_s": 38.045,
+          "val_loss": 2.01504,
+          "train_loss": 2.00269
+        },
+        {
+          "step": 120,
+          "wall_s": 50.787,
+          "val_loss": 1.96266,
+          "train_loss": 1.88907
+        }
+      ],
+      "optimizer": "BlockNCA3-zero-diag"
+    },
+    {
+      "label": "BlockNCA3-zero-diag@lr=0.00075",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.00075,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.97171,
+      "final_val_loss": 1.97171,
+      "val_gain": 1.00057,
+      "train_wall_s": 50.743,
+      "ms_per_step": 422.85,
+      "opt_state_mb": 2.69,
+      "bytes_per_param": 0.0216,
+      "peak_vram_gb": 2.955,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 12.488,
+          "val_loss": 2.35773,
+          "train_loss": 3.07041
+        },
+        {
+          "step": 60,
+          "wall_s": 25.247,
+          "val_loss": 2.18724,
+          "train_loss": 2.35238
+        },
+        {
+          "step": 90,
+          "wall_s": 38.0,
+          "val_loss": 2.0289,
+          "train_loss": 2.02036
+        },
+        {
+          "step": 120,
+          "wall_s": 50.743,
+          "val_loss": 1.97171,
+          "train_loss": 1.89007
+        }
+      ],
+      "optimizer": "BlockNCA3-zero-diag"
+    },
+    {
+      "label": "BlockNCA3-sub16-diag@lr=0.00045",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.00045,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.9547,
+      "final_val_loss": 1.9547,
+      "val_gain": 1.01758,
+      "train_wall_s": 52.622,
+      "ms_per_step": 438.52,
+      "opt_state_mb": 12.24,
+      "bytes_per_param": 0.0984,
+      "peak_vram_gb": 2.959,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 13.023,
+          "val_loss": 2.25198,
+          "train_loss": 2.79917
+        },
+        {
+          "step": 60,
+          "wall_s": 26.255,
+          "val_loss": 2.09075,
+          "train_loss": 2.22796
+        },
+        {
+          "step": 90,
+          "wall_s": 39.46,
+          "val_loss": 1.9957,
+          "train_loss": 1.99368
+        },
+        {
+          "step": 120,
+          "wall_s": 52.622,
+          "val_loss": 1.9547,
+          "train_loss": 1.8992
+        }
+      ],
+      "optimizer": "BlockNCA3-sub16-diag"
+    },
+    {
+      "label": "BlockNCA3-sub16-diag@lr=0.0006",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.0006,
+      "steps_completed": 120,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 1.96085,
+      "final_val_loss": 1.96085,
+      "val_gain": 1.01143,
+      "train_wall_s": 52.706,
+      "ms_per_step": 439.22,
+      "opt_state_mb": 12.24,
+      "bytes_per_param": 0.0984,
+      "peak_vram_gb": 2.959,
+      "diverged": false,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 13.008,
+          "val_loss": 2.28372,
+          "train_loss": 2.91406
+        },
+        {
+          "step": 60,
+          "wall_s": 26.343,
+          "val_loss": 2.14527,
+          "train_loss": 2.28344
+        },
+        {
+          "step": 90,
+          "wall_s": 39.506,
+          "val_loss": 2.00986,
+          "train_loss": 2.00064
+        },
+        {
+          "step": 120,
+          "wall_s": 52.706,
+          "val_loss": 1.96085,
+          "train_loss": 1.89124
+        }
+      ],
+      "optimizer": "BlockNCA3-sub16-diag"
+    },
+    {
+      "label": "BlockNCA3-sub16-polar3@lr=0.001",
+      "model_id": "openai-community/gpt2",
+      "lr": 0.001,
+      "steps_completed": 60,
+      "n_params": 124439808,
+      "init_val_loss": 2.97228,
+      "best_val_loss": 2.8531,
+      "final_val_loss": 11.32366,
+      "val_gain": 0.11918,
+      "train_wall_s": 33.29,
+      "ms_per_step": 554.84,
+      "opt_state_mb": 12.47,
+      "bytes_per_param": 0.1002,
+      "peak_vram_gb": 2.959,
+      "diverged": true,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 2.972276173532009
+        },
+        {
+          "step": 30,
+          "wall_s": 15.946,
+          "val_loss": 2.8531,
+          "train_loss": 6.68376
+        },
+        {
+          "step": 60,
+          "wall_s": 33.29,
+          "val_loss": 11.32366,
+          "train_loss": 13.27675
+        }
+      ],
+      "optimizer": "BlockNCA3-sub16-polar3"
+    }
+  ]
+}

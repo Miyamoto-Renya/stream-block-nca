@@ -1,0 +1,374 @@
+{
+  "best_per_opt": {
+    "Adafactor-Zero": {
+      "label": "Adafactor-Zero@lr=1.5e-05",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 1.5e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.18045,
+      "best_val": 1.28659,
+      "final_val": 1.28659,
+      "val_gain": 1.89386,
+      "opt_mb": 4.74,
+      "bpp": 0.0037,
+      "peak_gb": 5.81,
+      "wall_s": 149.23,
+      "ms_per_step": 3730.7,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.18045
+        },
+        {
+          "step": 20,
+          "wall_s": 74.5,
+          "val_loss": 1.38755
+        },
+        {
+          "step": 40,
+          "wall_s": 149.23,
+          "val_loss": 1.28659
+        }
+      ],
+      "optimizer": "Adafactor-Zero"
+    },
+    "BlockNCA-Sub16(diag)": {
+      "label": "BlockNCA-Sub16(diag)@lr=3.5e-05",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 3.5e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.18045,
+      "best_val": 1.27924,
+      "final_val": 1.27924,
+      "val_gain": 1.90121,
+      "opt_mb": 77.7,
+      "bpp": 0.0607,
+      "peak_gb": 5.878,
+      "wall_s": 169.55,
+      "ms_per_step": 4238.6,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.18045
+        },
+        {
+          "step": 20,
+          "wall_s": 84.65,
+          "val_loss": 1.40679
+        },
+        {
+          "step": 40,
+          "wall_s": 169.55,
+          "val_loss": 1.27924
+        }
+      ],
+      "optimizer": "BlockNCA-Sub16(diag)"
+    },
+    "BlockNCA-Zero(diag)": {
+      "label": "BlockNCA-Zero(diag)@lr=2.5e-05",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 2.5e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.18045,
+      "best_val": 1.27075,
+      "final_val": 1.27075,
+      "val_gain": 1.9097,
+      "opt_mb": 16.75,
+      "bpp": 0.0131,
+      "peak_gb": 5.821,
+      "wall_s": 162.04,
+      "ms_per_step": 4051.0,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.18045
+        },
+        {
+          "step": 20,
+          "wall_s": 81.02,
+          "val_loss": 1.38549
+        },
+        {
+          "step": 40,
+          "wall_s": 162.04,
+          "val_loss": 1.27075
+        }
+      ],
+      "optimizer": "BlockNCA-Zero(diag)"
+    },
+    "BlockNCA-Polar(int8)": {
+      "label": "BlockNCA-Polar(int8)@lr=0.00012",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 0.00012,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.18045,
+      "best_val": 1.79332,
+      "final_val": 1.79332,
+      "val_gain": 1.38713,
+      "opt_mb": 1290.34,
+      "bpp": 1.0086,
+      "peak_gb": 7.007,
+      "wall_s": 371.42,
+      "ms_per_step": 9285.4,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.18045
+        },
+        {
+          "step": 20,
+          "wall_s": 185.89,
+          "val_loss": 2.00286
+        },
+        {
+          "step": 40,
+          "wall_s": 371.42,
+          "val_loss": 1.79332
+        }
+      ],
+      "optimizer": "BlockNCA-Polar(int8)"
+    }
+  },
+  "all_runs": [
+    {
+      "label": "AdamW-SR@lr=2e-05",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 2e-05,
+      "oom": true,
+      "diverged": false,
+      "peak_gb": 7.172,
+      "optimizer": "AdamW-SR"
+    },
+    {
+      "label": "Muon-Decoupled-SR@lr=0.0001",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 0.0001,
+      "oom": true,
+      "diverged": false,
+      "peak_gb": 7.172,
+      "optimizer": "Muon-Decoupled-SR"
+    },
+    {
+      "label": "Adafactor-Zero@lr=1.5e-05",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 1.5e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.18045,
+      "best_val": 1.28659,
+      "final_val": 1.28659,
+      "val_gain": 1.89386,
+      "opt_mb": 4.74,
+      "bpp": 0.0037,
+      "peak_gb": 5.81,
+      "wall_s": 149.23,
+      "ms_per_step": 3730.7,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.18045
+        },
+        {
+          "step": 20,
+          "wall_s": 74.5,
+          "val_loss": 1.38755
+        },
+        {
+          "step": 40,
+          "wall_s": 149.23,
+          "val_loss": 1.28659
+        }
+      ],
+      "optimizer": "Adafactor-Zero"
+    },
+    {
+      "label": "Adafactor-Zero@lr=3e-05",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 3e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.18045,
+      "best_val": 1.29,
+      "final_val": 1.29,
+      "val_gain": 1.89045,
+      "opt_mb": 4.74,
+      "bpp": 0.0037,
+      "peak_gb": 5.81,
+      "wall_s": 149.39,
+      "ms_per_step": 3734.7,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.18045
+        },
+        {
+          "step": 20,
+          "wall_s": 74.72,
+          "val_loss": 1.44017
+        },
+        {
+          "step": 40,
+          "wall_s": 149.39,
+          "val_loss": 1.29
+        }
+      ],
+      "optimizer": "Adafactor-Zero"
+    },
+    {
+      "label": "BlockNCA-Sub16(diag)@lr=2e-05",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 2e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.18045,
+      "best_val": 1.27991,
+      "final_val": 1.27991,
+      "val_gain": 1.90054,
+      "opt_mb": 77.7,
+      "bpp": 0.0607,
+      "peak_gb": 5.878,
+      "wall_s": 169.74,
+      "ms_per_step": 4243.6,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.18045
+        },
+        {
+          "step": 20,
+          "wall_s": 84.85,
+          "val_loss": 1.37333
+        },
+        {
+          "step": 40,
+          "wall_s": 169.74,
+          "val_loss": 1.27991
+        }
+      ],
+      "optimizer": "BlockNCA-Sub16(diag)"
+    },
+    {
+      "label": "BlockNCA-Sub16(diag)@lr=3.5e-05",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 3.5e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.18045,
+      "best_val": 1.27924,
+      "final_val": 1.27924,
+      "val_gain": 1.90121,
+      "opt_mb": 77.7,
+      "bpp": 0.0607,
+      "peak_gb": 5.878,
+      "wall_s": 169.55,
+      "ms_per_step": 4238.6,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.18045
+        },
+        {
+          "step": 20,
+          "wall_s": 84.65,
+          "val_loss": 1.40679
+        },
+        {
+          "step": 40,
+          "wall_s": 169.55,
+          "val_loss": 1.27924
+        }
+      ],
+      "optimizer": "BlockNCA-Sub16(diag)"
+    },
+    {
+      "label": "BlockNCA-Zero(diag)@lr=2.5e-05",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 2.5e-05,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.18045,
+      "best_val": 1.27075,
+      "final_val": 1.27075,
+      "val_gain": 1.9097,
+      "opt_mb": 16.75,
+      "bpp": 0.0131,
+      "peak_gb": 5.821,
+      "wall_s": 162.04,
+      "ms_per_step": 4051.0,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.18045
+        },
+        {
+          "step": 20,
+          "wall_s": 81.02,
+          "val_loss": 1.38549
+        },
+        {
+          "step": 40,
+          "wall_s": 162.04,
+          "val_loss": 1.27075
+        }
+      ],
+      "optimizer": "BlockNCA-Zero(diag)"
+    },
+    {
+      "label": "BlockNCA-Polar(int8)@lr=0.00012",
+      "model_id": "LGAI-EXAONE/EXAONE-4.0-1.2B",
+      "lr": 0.00012,
+      "oom": false,
+      "diverged": false,
+      "n_params": 1279391488,
+      "init_val": 3.18045,
+      "best_val": 1.79332,
+      "final_val": 1.79332,
+      "val_gain": 1.38713,
+      "opt_mb": 1290.34,
+      "bpp": 1.0086,
+      "peak_gb": 7.007,
+      "wall_s": 371.42,
+      "ms_per_step": 9285.4,
+      "curve": [
+        {
+          "step": 0,
+          "wall_s": 0.0,
+          "val_loss": 3.18045
+        },
+        {
+          "step": 20,
+          "wall_s": 185.89,
+          "val_loss": 2.00286
+        },
+        {
+          "step": 40,
+          "wall_s": 371.42,
+          "val_loss": 1.79332
+        }
+      ],
+      "optimizer": "BlockNCA-Polar(int8)"
+    }
+  ]
+}
